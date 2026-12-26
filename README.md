@@ -16,7 +16,7 @@ Deep learning-powered maize leaf disease detection using the Swin Transformer ar
 
 ## Model Performance ( F1 Score)
 
-| Disease Class    | Accuracy |
+| Disease Class    | F1 |
 |-----------------|----------|
 | Healthy         | 100.00%  |
 | Common Rust     | 99.31%   |
