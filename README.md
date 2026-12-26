@@ -9,7 +9,6 @@ Deep learning-powered maize leaf disease detection using the Swin Transformer ar
 
 ## Key Features 
 
-- **High Accuracy**: 97%+ accuracy across all disease classes
 - **State-of-the-Art Architecture**: Utilizes Swin Transformer for superior feature extraction
 - **Production Ready**: Complete with data preprocessing, training, and inference pipelines
 - **Test Coverage**: Comprehensive test suite with all tests passing
